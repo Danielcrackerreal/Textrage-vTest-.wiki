@@ -1,3 +1,1 @@
-Welcome to the Textrage wiki!
-here, we talk about a game that no one talks about!
-MAT-
+글빡침의 공식 위키입니다!   별거 볼 거는 업지만 자유롭게 둘러보세요!
